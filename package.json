@@ -1,0 +1,24 @@
+{
+  "name": "xyn-bot",
+  "version": "3.0.0",
+  "description": "XYN-BOT (XAYONARA) - WhatsApp bot (Baileys) by RyotaXD",
+  "main": "xyn-bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node xyn-bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "jimp": "0.22.12",
+    "node-webpmux": "^3.1.7",
+    "pino": "^9.4.0",
+    "qrcode": "^1.5.3"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  }
+}
