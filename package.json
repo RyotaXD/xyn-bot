@@ -2,10 +2,10 @@
   "name": "xyn-bot",
   "version": "3.0.0",
   "description": "XYN-BOT (XAYONARA) - WhatsApp bot (Baileys) by RyotaXD",
-  "main": "xyn-bot.js",
+  "main": "main.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node xyn-bot.js"
+    "start": "node main.js"
   },
   "engines": {
     "node": ">=20"
