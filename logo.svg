@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+<rect x="2" y="2" width="1276" height="636" rx="28" fill="#07090d" stroke="#262e38" stroke-width="3"/>
+<rect x="298" y="96" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="466" y="96" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="340" y="138" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="424" y="138" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="382" y="180" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="340" y="222" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="424" y="222" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="298" y="264" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="466" y="264" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="538" y="96" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="706" y="96" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="580" y="138" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="664" y="138" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="622" y="180" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="622" y="222" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="622" y="264" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="778" y="96" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="946" y="96" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="778" y="138" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="820" y="138" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="946" y="138" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="778" y="180" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="862" y="180" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="946" y="180" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="778" y="222" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="904" y="222" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="946" y="222" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="778" y="264" width="36" height="36" rx="5" fill="#3fb950"/>
+<rect x="946" y="264" width="36" height="36" rx="5" fill="#3fb950"/>
+<text x="640" y="478" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="bold" fill="#e6edf3" text-anchor="middle">XYN-BOT</text>
+<text x="640" y="540" font-family="monospace" font-size="34" fill="#8b949e" text-anchor="middle">WhatsApp Bot Multi-Fitur</text>
+<text x="640" y="592" font-family="monospace" font-size="28" fill="#58a6ff" text-anchor="middle">by RyotaXD</text>
+</svg>

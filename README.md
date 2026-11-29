@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="XYN-BOT" width="560">
+  <img src="logo.svg" alt="XYN-BOT" width="560">
 </p>
 
 # XYN-BOT
