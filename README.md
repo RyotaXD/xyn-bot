@@ -63,3 +63,21 @@ Setelah terhubung, bot siap menerima perintah. Ketik `.menu` di chat untuk melih
 **RyotaXD**
 - GitHub: [github.com/RyotaXD](https://github.com/RyotaXD)
 - WhatsApp: [wa.me/62895428421402](https://wa.me/62895428421402)
+
+## Sewa & Harga
+
+Bot ini juga disewakan. Pilih paket yang cocok:
+
+| Paket | Harga | Keterangan |
+|---|---|---|
+| **Sewa Script** | Rp15.000 (sekali bayar) | File bot full fitur, jalan di panel/Termux kamu sendiri |
+| **Bot Jadi** | Rp15.000 / 30 hari | Tinggal pakai dengan nomor kamu sendiri (jadibot, maks 5 slot) |
+| **Sewa Grup** | Rp10.000 / 30 hari | Bot masuk dan menjaga grup WhatsApp kamu |
+
+Fitur andalan: stiker bersuara (`.ssuara`), gacha, level & XP, menu dashboard gambar, `.rvo`, dan banyak lagi — ketik `.menu` buat lihat semuanya.
+
+**Order / tanya-tanya:** chat WhatsApp [wa.me/6283862743192](https://wa.me/6283862743192)
+
+Pembayaran via QRIS (semua e-wallet / m-banking):
+
+<img src="https://raw.githubusercontent.com/RyotaXD/RyotaXD/main/qris-donasi.png" alt="QRIS Pembayaran" width="320" />
