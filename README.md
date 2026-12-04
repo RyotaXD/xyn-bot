@@ -76,7 +76,7 @@ Bot ini juga disewakan. Pilih paket yang cocok:
 
 Fitur andalan: stiker bersuara (`.ssuara`), gacha, level & XP, menu dashboard gambar, `.rvo`, dan banyak lagi — ketik `.menu` buat lihat semuanya.
 
-**Order / tanya-tanya:** chat WhatsApp [wa.me/6283862743192](https://wa.me/6283862743192)
+**Order / tanya-tanya:** chat WhatsApp [wa.me/62895428421402](https://wa.me/62895428421402)
 
 Pembayaran via QRIS (semua e-wallet / m-banking):
 
